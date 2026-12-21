@@ -1,1 +1,2 @@
-なし
+4;insert 12;insert 22;delete 12;find 22
+5;insert 15;insert 25;insert 35;delete 15;find 35
